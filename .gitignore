@@ -1,0 +1,7 @@
+/vendor/
+.env
+/app/Views/cache/*
+!/app/Views/cache/.gitkeep
+.gemini/
+.idea/
+.vscode/
