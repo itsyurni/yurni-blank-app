@@ -25,7 +25,7 @@
 ### 1. تحميل المشروع
 يمكنك تحميل المشروع مباشرة أو عبر Git:
 ```bash
-git clone https://github.com/your-username/yurni-starter.git
+git clone https://github.com/itsyurni/yurni-blank-app.git
 cd yurni-starter
 ```
 
